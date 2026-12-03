@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T10:43:08.715180+00:00",
-  "generated_et": "2026-12-03 5:43 AM ET",
+  "generated_at": "2026-12-03T15:47:27.773955+00:00",
+  "generated_et": "2026-12-03 10:47 AM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "盘前简报",
+  "mode": "晨间简报",
   "market_session": "2026-12-02",
   "overview": "中性 · 明显分化",
   "weekly_events": {
@@ -23,64 +23,9 @@
     "events": []
   },
   "premarket": {
-    "active": true,
-    "as_of": "2026-12-03T10:27:00+00:00",
-    "feed": "sip",
-    "moves": {
-      "SPY": {
-        "price": 735.15,
-        "previous_close": 738.86,
-        "change_pct": -0.5021,
-        "volume": 201842,
-        "high": 739.82,
-        "low": 732.92,
-        "as_of": "2026-12-03T10:27:00+00:00"
-      },
-      "QQQ": {
-        "price": 663.8,
-        "previous_close": 666.26,
-        "change_pct": -0.3692,
-        "volume": 750136,
-        "high": 670.71,
-        "low": 660.61,
-        "as_of": "2026-12-03T10:27:00+00:00"
-      },
-      "IWM": {
-        "price": 276.35,
-        "previous_close": 276.97,
-        "change_pct": -0.2239,
-        "volume": 62227,
-        "high": 277.2,
-        "low": 275.68,
-        "as_of": "2026-12-03T10:25:00+00:00"
-      },
-      "SMH": {
-        "price": 455.4,
-        "previous_close": 455.42,
-        "change_pct": -0.0044,
-        "volume": 49221,
-        "high": 464.0,
-        "low": 451.45,
-        "as_of": "2026-12-03T10:19:00+00:00"
-      },
-      "MRVL": {
-        "price": 155.76,
-        "previous_close": 153.92,
-        "change_pct": 1.1954,
-        "volume": 427123,
-        "high": 158.75,
-        "low": 152.51,
-        "as_of": "2026-12-03T10:27:00+00:00"
-      },
-      "SPCX": {
-        "price": 139.14,
-        "previous_close": 139.87,
-        "change_pct": -0.5219,
-        "volume": 937383,
-        "high": 141.04,
-        "low": 138.0,
-        "as_of": "2026-12-03T10:27:00+00:00"
-      }
-    }
+    "active": false,
+    "as_of": null,
+    "feed": "unavailable",
+    "moves": {}
   }
 }
