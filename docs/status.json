@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T09:01:08.894142+00:00",
-  "generated_et": "2026-12-07 4:01 AM ET",
+  "generated_at": "2026-12-07T22:43:43.115581+00:00",
+  "generated_et": "2026-12-07 5:43 PM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "盘前简报",
-  "market_session": "2026-12-04",
+  "mode": "收盘复盘",
+  "market_session": "2026-12-07",
   "overview": "偏利空",
   "weekly_events": {
     "week_start": "2026-12-07",
@@ -23,7 +23,7 @@
     "events": []
   },
   "premarket": {
-    "active": true,
+    "active": false,
     "as_of": null,
     "feed": "unavailable",
     "moves": {}
