@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T18:05:59.165767+00:00",
-  "generated_et": "2026-12-09 1:05 PM ET",
+  "generated_at": "2026-12-10T04:01:56.764112+00:00",
+  "generated_et": "2026-12-09 11:01 PM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "晨间简报",
-  "market_session": "2026-12-08",
-  "overview": "偏利好",
+  "mode": "收盘复盘",
+  "market_session": "2026-12-09",
+  "overview": "中性偏利好 · 结构分化",
   "weekly_events": {
     "week_start": "2026-12-07",
     "week_end": "2026-12-13",
