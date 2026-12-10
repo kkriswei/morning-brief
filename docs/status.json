@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T07:32:42.243662+00:00",
-  "generated_et": "2026-12-10 2:32 AM ET",
+  "generated_at": "2026-12-10T09:01:55.045189+00:00",
+  "generated_et": "2026-12-10 4:01 AM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "晨间简报",
+  "mode": "盘前简报",
   "market_session": "2026-12-09",
   "overview": "中性偏利好 · 结构分化",
   "weekly_events": {
@@ -23,7 +23,7 @@
     "events": []
   },
   "premarket": {
-    "active": false,
+    "active": true,
     "as_of": null,
     "feed": "unavailable",
     "moves": {}
