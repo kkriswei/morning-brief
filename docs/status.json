@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T09:57:31.145039+00:00",
-  "generated_et": "2026-12-10 4:57 AM ET",
+  "generated_at": "2026-12-11T00:34:14.225521+00:00",
+  "generated_et": "2026-12-10 7:34 PM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "盘前简报",
-  "market_session": "2026-12-09",
-  "overview": "中性偏利好 · 结构分化",
+  "mode": "收盘复盘",
+  "market_session": "2026-12-10",
+  "overview": "偏利空",
   "weekly_events": {
     "week_start": "2026-12-07",
     "week_end": "2026-12-13",
@@ -23,64 +23,9 @@
     "events": []
   },
   "premarket": {
-    "active": true,
-    "as_of": "2026-12-10T09:41:00+00:00",
-    "feed": "sip",
-    "moves": {
-      "SPY": {
-        "price": 719.6,
-        "previous_close": 724.75,
-        "change_pct": -0.7106,
-        "volume": 41021,
-        "high": 720.3266,
-        "low": 718.45,
-        "as_of": "2026-12-10T09:41:00+00:00"
-      },
-      "QQQ": {
-        "price": 646.305,
-        "previous_close": 653.69,
-        "change_pct": -1.1297,
-        "volume": 148299,
-        "high": 647.25,
-        "low": 644.9,
-        "as_of": "2026-12-10T09:41:00+00:00"
-      },
-      "IWM": {
-        "price": 270.2,
-        "previous_close": 272.44,
-        "change_pct": -0.8222,
-        "volume": 4849,
-        "high": 270.31,
-        "low": 269.81,
-        "as_of": "2026-12-10T09:37:00+00:00"
-      },
-      "SMH": {
-        "price": 428.0,
-        "previous_close": 435.76,
-        "change_pct": -1.7808,
-        "volume": 7844,
-        "high": 429.59,
-        "low": 427.0,
-        "as_of": "2026-12-10T09:41:00+00:00"
-      },
-      "MRVL": {
-        "price": 149.83,
-        "previous_close": 153.88,
-        "change_pct": -2.6319,
-        "volume": 28002,
-        "high": 150.42,
-        "low": 149.0,
-        "as_of": "2026-12-10T09:41:00+00:00"
-      },
-      "SPCX": {
-        "price": 138.84,
-        "previous_close": 137.98,
-        "change_pct": 0.6233,
-        "volume": 198313,
-        "high": 139.05,
-        "low": 137.65,
-        "as_of": "2026-12-10T09:41:00+00:00"
-      }
-    }
+    "active": false,
+    "as_of": null,
+    "feed": "unavailable",
+    "moves": {}
   }
 }
