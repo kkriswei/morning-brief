@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T09:20:45.374446+00:00",
-  "generated_et": "2026-12-16 4:20 AM ET",
+  "generated_at": "2026-12-16T09:37:20.230870+00:00",
+  "generated_et": "2026-12-16 4:37 AM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
@@ -24,62 +24,62 @@
   },
   "premarket": {
     "active": true,
-    "as_of": "2026-12-16T09:04:00+00:00",
+    "as_of": "2026-12-16T09:21:00+00:00",
     "feed": "sip",
     "moves": {
       "SPY": {
-        "price": 693.75,
+        "price": 694.16,
         "previous_close": 688.57,
-        "change_pct": 0.7523,
-        "volume": 12497,
-        "high": 693.98,
+        "change_pct": 0.8118,
+        "volume": 35063,
+        "high": 694.3,
         "low": 693.25,
-        "as_of": "2026-12-16T09:04:00+00:00"
+        "as_of": "2026-12-16T09:21:00+00:00"
       },
       "QQQ": {
-        "price": 634.2,
+        "price": 633.86,
         "previous_close": 626.53,
-        "change_pct": 1.2242,
-        "volume": 30192,
-        "high": 634.38,
+        "change_pct": 1.1699,
+        "volume": 69752,
+        "high": 634.5,
         "low": 633.25,
-        "as_of": "2026-12-16T09:04:00+00:00"
+        "as_of": "2026-12-16T09:21:00+00:00"
       },
       "IWM": {
-        "price": 257.67,
+        "price": 257.78,
         "previous_close": 256.57,
-        "change_pct": 0.4287,
-        "volume": 396,
-        "high": 257.7,
-        "low": 257.67,
-        "as_of": "2026-12-16T09:01:00+00:00"
+        "change_pct": 0.4716,
+        "volume": 4136,
+        "high": 257.91,
+        "low": 257.62,
+        "as_of": "2026-12-16T09:18:00+00:00"
       },
       "SMH": {
-        "price": 419.69,
+        "price": 418.89,
         "previous_close": 409.58,
-        "change_pct": 2.4684,
-        "volume": 998,
+        "change_pct": 2.2731,
+        "volume": 6048,
         "high": 420.0,
-        "low": 419.69,
-        "as_of": "2026-12-16T09:04:00+00:00"
+        "low": 418.25,
+        "as_of": "2026-12-16T09:21:00+00:00"
       },
       "MRVL": {
-        "price": 154.157,
+        "price": 153.59,
         "previous_close": 149.16,
-        "change_pct": 3.3501,
-        "volume": 5759,
+        "change_pct": 2.97,
+        "volume": 18974,
         "high": 154.28,
-        "low": 153.67,
-        "as_of": "2026-12-16T09:04:00+00:00"
+        "low": 153.22,
+        "as_of": "2026-12-16T09:19:00+00:00"
       },
       "SPCX": {
-        "price": 150.15,
+        "price": 150.1,
         "previous_close": 149.25,
-        "change_pct": 0.603,
-        "volume": 38972,
-        "high": 150.2,
+        "change_pct": 0.5695,
+        "volume": 103324,
+        "high": 150.26,
         "low": 149.9,
-        "as_of": "2026-12-16T09:04:00+00:00"
+        "as_of": "2026-12-16T09:21:00+00:00"
       }
     }
   }
