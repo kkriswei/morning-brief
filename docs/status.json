@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T03:23:37.836900+00:00",
-  "generated_et": "2026-12-16 10:23 PM ET",
+  "generated_at": "2026-12-17T10:13:24.369805+00:00",
+  "generated_et": "2026-12-17 5:13 AM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "收盘复盘",
+  "mode": "盘前简报",
   "market_session": "2026-12-16",
   "overview": "偏利好",
   "weekly_events": {
@@ -23,9 +23,64 @@
     "events": []
   },
   "premarket": {
-    "active": false,
-    "as_of": null,
-    "feed": "unavailable",
-    "moves": {}
+    "active": true,
+    "as_of": "2026-12-17T09:57:00+00:00",
+    "feed": "sip",
+    "moves": {
+      "SPY": {
+        "price": 704.56,
+        "previous_close": 696.15,
+        "change_pct": 1.2081,
+        "volume": 124363,
+        "high": 705.13,
+        "low": 702.34,
+        "as_of": "2026-12-17T09:57:00+00:00"
+      },
+      "QQQ": {
+        "price": 650.86,
+        "previous_close": 638.94,
+        "change_pct": 1.8656,
+        "volume": 477124,
+        "high": 651.79,
+        "low": 647.9139,
+        "as_of": "2026-12-17T09:57:00+00:00"
+      },
+      "IWM": {
+        "price": 259.99,
+        "previous_close": 258.54,
+        "change_pct": 0.5608,
+        "volume": 47805,
+        "high": 260.25,
+        "low": 259.74,
+        "as_of": "2026-12-17T09:56:00+00:00"
+      },
+      "SMH": {
+        "price": 447.0,
+        "previous_close": 432.29,
+        "change_pct": 3.4028,
+        "volume": 38979,
+        "high": 448.28,
+        "low": 443.2,
+        "as_of": "2026-12-17T09:56:00+00:00"
+      },
+      "MRVL": {
+        "price": 165.15,
+        "previous_close": 159.15,
+        "change_pct": 3.77,
+        "volume": 123567,
+        "high": 166.07,
+        "low": 163.64,
+        "as_of": "2026-12-17T09:57:00+00:00"
+      },
+      "SPCX": {
+        "price": 149.38,
+        "previous_close": 147.21,
+        "change_pct": 1.4741,
+        "volume": 306501,
+        "high": 149.6625,
+        "low": 148.15,
+        "as_of": "2026-12-17T09:57:00+00:00"
+      }
+    }
   }
 }
