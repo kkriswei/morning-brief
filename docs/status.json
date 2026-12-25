@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T21:21:13.060685+00:00",
-  "generated_et": "2026-12-24 4:21 PM ET",
+  "generated_at": "2026-12-25T00:46:19.600517+00:00",
+  "generated_et": "2026-12-24 7:46 PM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "晨间简报",
-  "market_session": "2026-12-23",
+  "mode": "收盘复盘",
+  "market_session": "2026-12-24",
   "overview": "偏利好",
   "weekly_events": {
     "week_start": "2026-12-21",
