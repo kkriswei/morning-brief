@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T01:45:20.112240+00:00",
-  "generated_et": "2026-12-25 8:45 PM ET",
+  "generated_at": "2026-12-26T06:38:18.419929+00:00",
+  "generated_et": "2026-12-26 1:38 AM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "收盘复盘",
+  "mode": "周末新闻",
   "market_session": "2026-12-24",
   "overview": "偏利好",
   "weekly_events": {
-    "week_start": "2026-12-21",
-    "week_end": "2026-12-27",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
     "verified_at": "2026-09-03T22:05:00+00:00",
     "portfolio_symbols": [
       "SMH",
