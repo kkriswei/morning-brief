@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T14:01:27.194168+00:00",
-  "generated_et": "2026-12-30 9:01 AM ET",
+  "generated_at": "2026-12-30T20:10:41.707201+00:00",
+  "generated_et": "2026-12-30 3:10 PM ET",
   "refresh_policy": {
     "backend_target_minutes": 15,
     "browser_check_minutes": 1,
     "scheduler": "GitHub Actions best effort"
   },
-  "mode": "盘前简报",
+  "mode": "晨间简报",
   "market_session": "2026-12-29",
   "overview": "偏利空",
   "weekly_events": {
@@ -23,64 +23,9 @@
     "events": []
   },
   "premarket": {
-    "active": true,
-    "as_of": "2026-12-30T13:45:00+00:00",
-    "feed": "sip",
-    "moves": {
-      "SPY": {
-        "price": 737.22,
-        "previous_close": 736.27,
-        "change_pct": 0.129,
-        "volume": 263865,
-        "high": 738.01,
-        "low": 736.09,
-        "as_of": "2026-12-30T13:45:00+00:00"
-      },
-      "QQQ": {
-        "price": 677.97,
-        "previous_close": 674.72,
-        "change_pct": 0.4817,
-        "volume": 459750,
-        "high": 679.01,
-        "low": 674.214,
-        "as_of": "2026-12-30T13:45:00+00:00"
-      },
-      "IWM": {
-        "price": 266.92,
-        "previous_close": 266.58,
-        "change_pct": 0.1275,
-        "volume": 114935,
-        "high": 267.33,
-        "low": 266.55,
-        "as_of": "2026-12-30T13:45:00+00:00"
-      },
-      "SMH": {
-        "price": 448.76,
-        "previous_close": 444.03,
-        "change_pct": 1.0652,
-        "volume": 54552,
-        "high": 449.64,
-        "low": 446.22,
-        "as_of": "2026-12-30T13:45:00+00:00"
-      },
-      "MRVL": {
-        "price": 161.12,
-        "previous_close": 159.62,
-        "change_pct": 0.9397,
-        "volume": 113320,
-        "high": 161.5312,
-        "low": 159.221,
-        "as_of": "2026-12-30T13:45:00+00:00"
-      },
-      "SPCX": {
-        "price": 155.3,
-        "previous_close": 154.5,
-        "change_pct": 0.5178,
-        "volume": 720351,
-        "high": 155.77,
-        "low": 155.0,
-        "as_of": "2026-12-30T13:45:00+00:00"
-      }
-    }
+    "active": false,
+    "as_of": null,
+    "feed": "unavailable",
+    "moves": {}
   }
 }
